@@ -62,7 +62,7 @@ public class SecurityConfig {
 
     private CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration config = new CorsConfiguration();
-        config.setAllowedOrigins(List.of("https://authify-frontend.onrender.com"));
+        config.setAllowedOrigins(List.of("https://authify-frontend.onrender.com","http://localhost:5173/"));
         config.setAllowedMethods(List.of("GET","POST","DELETE","PUT","PATCH","OPTIONS"));
         config.setAllowedHeaders(List.of("Authorization","Content-Type"));
         config.setAllowCredentials(true);
